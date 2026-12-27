@@ -2,12 +2,501 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LANEprojects</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="landing.css">
-    <script src="app.js" defer></script>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#BDCFE2">
+
+    <title>LANEprojects — Главная</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto+Condensed:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="/landing.css">
 </head>
+
 <body>
+
+<div class="page" id="home">
+
+    <header class="header">
+
+        <a href="#home" class="logo">
+            LANEprojects.
+        </a>
+
+        <nav class="navigation" aria-label="Навигация">
+
+            <a href="#home">Главная</a>
+            <a href="#features">Возможности</a>
+            <a href="#about">О проекте</a>
+
+        </nav>
+
+        <button class="button button-outline header-login"
+                type="button"
+                data-login>
+
+            <span>Войти</span>
+            <span class="arrow">→</span>
+
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <span class="hero-corner" aria-hidden="true"></span>
+
+            <div class="hero-art" aria-hidden="true">
+
+                <img class="asset hero-mountain"
+                     src="/images/hero-mountain.png"
+                     alt="">
+
+                <img class="asset hero-laptop"
+                     src="/images/hero-laptop.png"
+                     alt="">
+
+            </div>
+
+            <div class="hero-content">
+
+                <div class="technical hero-label">
+                    [ ФРИЛАНС-ПЛАТФОРМА ]
+                </div>
+
+                <h1 class="hero-title">
+                    <span>LANEPROJECTS.</span>
+                    <span>ЗАКАЗЫ. ПРОЕКТЫ.</span>
+                    <span>РЕАЛЬНАЯ РАБОТА.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Платформа для управления заказами<br>
+                    и проектами. Создавайте заказы,
+                    отслеживайте<br>
+                    статусы и находите исполнителей.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="button button-primary"
+                            type="button"
+                            data-login>
+
+                        <span>Войти в систему</span>
+                        <span class="arrow">→</span>
+
+                    </button>
+
+                    <a class="button button-outline hero-about"
+                       href="#about">
+
+                        <span>О проекте</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-information technical"
+                 aria-hidden="true">
+
+                <span>[ ПРОЕКТЫ ]</span>
+                <span>[ ЗАКАЗЫ ]</span>
+                <span>[ СТАТУСЫ ]</span>
+                <span>[ УПРАВЛЕНИЕ ]</span>
+
+            </div>
+
+            <span class="cross cross-top"
+                  aria-hidden="true"></span>
+
+            <span class="cross cross-bottom"
+                  aria-hidden="true"></span>
+
+        </section>
+
+
+        <section class="features" id="features">
+
+            <div class="features-inner">
+
+                <div class="features-intro">
+
+                    <div class="technical">
+                        [ ВОЗМОЖНОСТИ ]
+                    </div>
+
+                    <h2 class="section-title">
+
+                        <span>ВСЁ ДЛЯ</span>
+                        <span>ЭФФЕКТИВНОЙ</span>
+                        <span>РАБОТЫ</span>
+
+                    </h2>
+
+                </div>
+
+                <div class="feature-list">
+
+                    <article class="feature-card">
+
+                        <div class="feature-image">
+
+                            <img class="asset"
+                                 src="/images/project-management.png"
+                                 alt="">
+
+                        </div>
+
+                        <div class="feature-content">
+
+                            <h3>
+                                Управление<br>
+                                заказами
+                            </h3>
+
+                            <span class="feature-arrow"
+                                  aria-hidden="true">
+                                ↗
+                            </span>
+
+                            <p>
+                                Создавайте и ведите<br>
+                                заказы в одном месте.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="feature-card">
+
+                        <div class="feature-image">
+
+                            <img class="asset"
+                                 src="/images/time-tracking.png"
+                                 alt="">
+
+                        </div>
+
+                        <div class="feature-content">
+
+                            <h3>
+                                Отслеживание<br>
+                                выполнения
+                            </h3>
+
+                            <span class="feature-arrow"
+                                  aria-hidden="true">
+                                ↗
+                            </span>
+
+                            <p>
+                                Контролируйте статус<br>
+                                и прогресс работ.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="feature-card">
+
+                        <div class="feature-image">
+
+                            <img class="asset"
+                                 src="/images/project-categories.png"
+                                 alt="">
+
+                        </div>
+
+                        <div class="feature-content">
+
+                            <h3>
+                                Категории<br>
+                                проектов
+                            </h3>
+
+                            <span class="feature-arrow"
+                                  aria-hidden="true">
+                                ↗
+                            </span>
+
+                            <p>
+                                Группируйте заказы<br>
+                                по направлениям.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="about" id="about">
+
+            <div class="about-inner">
+
+                <div class="about-content">
+
+                    <div class="technical">
+                        [ О ПРОЕКТЕ ]
+                    </div>
+
+                    <h2 class="about-title">
+
+                        <span>ЧТО ТАКОЕ</span>
+                        <span>LANEPROJECTS?</span>
+
+                    </h2>
+
+                    <p class="about-description">
+
+                        Это учебный проект — веб-приложение<br>
+
+                        для организации работы с
+                        фриланс-заказами.<br>
+
+                        Система позволяет создавать заказы,
+                        управлять<br>
+
+                        их статусами и категориями, а также
+                        отслеживать<br>
+
+                        выполнение.
+
+                    </p>
+
+                    <a class="button button-light"
+                       href="#advantages">
+
+                        <span>Узнать больше</span>
+                        <span class="arrow">→</span>
+
+                    </a>
+
+                </div>
+
+                <div class="about-art" aria-hidden="true">
+
+                    <span class="frame-corner top-left"></span>
+                    <span class="frame-corner top-right"></span>
+                    <span class="frame-corner bottom-left"></span>
+                    <span class="frame-corner bottom-right"></span>
+
+                    <img class="asset about-image"
+                         src="/images/about-project.png"
+                         alt="">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="advantages" id="advantages">
+
+            <div class="advantages-row">
+
+                <div class="technical advantages-label">
+                    [ ПРЕИМУЩЕСТВА ]
+                </div>
+
+                <div class="advantage">
+
+                    <svg viewBox="0 0 32 32"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <circle cx="15" cy="17" r="11"/>
+                        <circle cx="15" cy="17" r="6"/>
+                        <circle cx="15" cy="17" r="2"/>
+
+                        <path d="M15 17L26 6M22 6H26V10"/>
+
+                    </svg>
+
+                    <span>
+                        Простой<br>
+                        интерфейс
+                    </span>
+
+                </div>
+
+
+                <div class="advantage">
+
+                    <svg viewBox="0 0 32 32"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <path d="M19 2L5 19H15L12 30L27 12H17L19 2Z"/>
+
+                    </svg>
+
+                    <span>
+                        Быстрая<br>
+                        работа
+                    </span>
+
+                </div>
+
+
+                <div class="advantage">
+
+                    <svg viewBox="0 0 32 32"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <path d="M16 3L30 11L16 19L2 11L16 3Z"/>
+                        <path d="M2 17L16 25L30 17"/>
+                        <path d="M2 23L16 31L30 23"/>
+
+                    </svg>
+
+                    <span>
+                        Удобная<br>
+                        структура
+                    </span>
+
+                </div>
+
+
+                <div class="advantage">
+
+                    <svg viewBox="0 0 32 32"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <path d="M16 2L29 7V15C29 22 24 27 16 31C8 27 3 22 3 15V7L16 2Z"/>
+                        <path d="M10 16L14 20L22 11"/>
+
+                    </svg>
+
+                    <span>
+                        Надёжное<br>
+                        хранение данных
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer class="footer">
+
+            <img class="asset footer-mountain"
+                 src="/images/footer-mountain.png"
+                 alt="">
+
+            <div class="footer-information technical">
+
+                <span>[ LANEPROJECTS ]</span>
+                <span>FREELANCE PLATFORM</span>
+                <span>v1.0.0</span>
+
+                <div class="barcode" aria-hidden="true"></div>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<dialog class="login-dialog"
+        id="loginDialog"
+        aria-labelledby="loginTitle">
+
+    <div class="login-panel">
+
+        <button class="login-close"
+                type="button"
+                aria-label="Закрыть окно">
+            ×
+        </button>
+
+        <div class="technical login-label">
+            [ LANEPROJECTS ]
+        </div>
+
+        <h2 id="loginTitle">
+            Вход в систему
+        </h2>
+
+        <p class="login-description">
+            Введите данные для входа.
+        </p>
+
+        <form id="loginForm">
+
+            <label for="username">
+                Логин
+            </label>
+
+            <input id="username"
+                   name="username"
+                   type="text"
+                   placeholder="Введите логин"
+                   autocomplete="username"
+                   required>
+
+            <label for="password">
+                Пароль
+            </label>
+
+            <input id="password"
+                   name="password"
+                   type="password"
+                   placeholder="Введите пароль"
+                   autocomplete="current-password"
+                   required>
+
+            <div class="login-error"
+                 id="loginError"
+                 role="alert"></div>
+
+            <button class="button button-primary login-submit"
+                    type="submit">
+
+                <span>Войти в систему</span>
+                <span class="arrow">→</span>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</dialog>
+
+<script src="/app.js" defer></script>
+
 </body>
 </html>
